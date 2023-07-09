@@ -8,5 +8,5 @@ This directory should contain How To guides and supporting documents for SovARTI
 ------------
 
 ## Standard Operating Procedures [SOP]
-* [Safe Talk & Text SOP](https://github.com/SovereigntyMedia/SovARTIA/wiki/1%7C-Recommended-Applications-for-Applicable-Threat-Models#communication-apps)
+* [Safe Talk & Text SOP](https://github.com/SovARTIA/Public/wiki/1%7C-Recommended-Applications-for-Applicable-Threat-Models)
 * Safe Web Browsing SOP
