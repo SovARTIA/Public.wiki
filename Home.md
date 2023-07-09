@@ -1,10 +1,10 @@
 # Welcome to Sovereignty ARTIA Wiki
-This shall serve as our home for data intelligence for the commonwealth.
-This directory should contain How To guides and supporting documents for SovARTIA videos published on social media platforms.
+
+The purpose of this wiki is to provide a detailed walkthrough for the various resources found in the repo.
+This should also include How To guides and supporting documents for SovARTIA videos published on social media platforms.
 
 ------------
-<h3><div style="text-align: center"><strong>**Sovereignty ARTIA recommends using a Decentralized & Diversified Zero Trust Threat Model**</strong></div></h3>
-
+### Sovereignty ARTIA recommends using a Decentralized & Diversified Zero Trust Threat Model
 ------------
 
 ## Standard Operating Procedures [SOP]
